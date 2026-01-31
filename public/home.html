@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Patron | Home</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="logo">Velvet Patron</div>
+      <div class="nav-links">
+        <a href="/home">Home</a>
+        <a href="/exclusive">Exclusive Content</a>
+      </div>
+    </nav>
+
+    <div class="home-layout">
+      <aside class="sidebar">
+        <button id="sidebar-home">Home</button>
+        <button id="sidebar-account">Account</button>
+        <button id="sidebar-support">Support</button>
+        <button id="sidebar-contact">Contact</button>
+      </aside>
+      <main class="main-content">
+        <h1 id="main-heading">Your Media Feed</h1>
+        <p id="main-description">Fresh uploads from the community.</p>
+        <div class="media-grid" id="media-grid"></div>
+      </main>
+    </div>
+
+    <div id="contact-modal" class="modal-overlay contact-modal hidden">
+      <div class="modal">
+        <h2>Contact Support</h2>
+        <form id="contact-form">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="email" type="email" required placeholder="you@example.com" />
+
+          <label for="contact-issue">Issue</label>
+          <select id="contact-issue" name="issue" required>
+            <option value="Payment">Payment</option>
+            <option value="Account">Account</option>
+            <option value="Subscription">Subscription</option>
+          </select>
+
+          <label for="contact-description">Description</label>
+          <textarea id="contact-description" name="description" required></textarea>
+          <div class="word-count" id="word-count">0/200 words</div>
+
+          <button class="button-primary" type="submit">Send</button>
+          <p class="status-text" id="contact-status"></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+    <script src="/home.js"></script>
+  </body>
+</html>

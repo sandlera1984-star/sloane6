@@ -1,0 +1,19 @@
+{
+  "name": "sloane6-patron-site",
+  "version": "1.0.0",
+  "description": "Patreon-style demo with uploads and contact form.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.14"
+  }
+}
