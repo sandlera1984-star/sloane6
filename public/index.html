@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Patron</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="logo">Velvet Patron</div>
+      <div class="nav-links">
+        <a href="/home">Home</a>
+        <a href="/exclusive">Exclusive Content</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Fuel the creators you love.</h1>
+        <p>
+          Join a premium fan community and unlock behind-the-scenes moments,
+          weekly drops, and VIP live sessions — all wrapped in a pink + purple glow.
+        </p>
+        <div class="signup-row">
+          <button class="button-primary" id="signup-button">Sign Up</button>
+          <span class="price-text">5 CAD a month</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Creator perks</h2>
+        <ul>
+          <li>Weekly personal updates and exclusive newsletters.</li>
+          <li>Private live-streams and creator Q&amp;As.</li>
+          <li>Digital downloads and surprise thank-you gifts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Admin Uploads</h2>
+        <p><strong>Note:</strong> This demo uses a simple client-side lock and is not secure.</p>
+        <label for="admin-code">Admin Access Code</label>
+        <input id="admin-code" type="password" placeholder="Enter code" />
+        <button class="button-primary" id="unlock-uploads">Unlock Uploads</button>
+        <p class="status-text" id="admin-status">Uploads are locked.</p>
+
+        <div class="upload-zone" data-enabled="false" data-type="image" id="image-zone">
+          <input type="file" accept="image/*" multiple />
+          <strong>Upload Images</strong>
+          <p>Drag &amp; drop or click to select.</p>
+        </div>
+        <div class="upload-zone" data-enabled="false" data-type="video" id="video-zone">
+          <input type="file" accept="video/*" multiple />
+          <strong>Upload Videos</strong>
+          <p>Drag &amp; drop or click to select.</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="construction-popup" class="popup-circle hidden">Under Construction</div>
+
+    <div id="terms-modal" class="modal-overlay hidden">
+      <div class="modal">
+        <h2>Terms &amp; Conditions</h2>
+        <div class="terms-box">
+          <p>
+            Welcome to Velvet Patron. By accessing this site, you agree to the following terms.
+            These terms are a generic template and are not legal advice. You should consult a
+            qualified attorney for guidance specific to your situation.
+          </p>
+          <p>
+            <strong>No refunds:</strong> All payments and subscriptions are final and non-refundable.
+            You acknowledge that digital goods and membership access are delivered immediately.
+          </p>
+          <p>
+            <strong>Subscription and payment:</strong> Subscriptions renew automatically unless
+            canceled before the billing date. We are not responsible for any overdraft or bank fees.
+          </p>
+          <p>
+            <strong>Limitation of liability:</strong> Velvet Patron and its creators are not liable
+            for any indirect, incidental, special, or consequential damages arising from use of the
+            service.
+          </p>
+          <p>
+            <strong>Indemnity:</strong> You agree to indemnify and hold harmless Velvet Patron from
+            any claims arising from your use of the service or breach of these terms.
+          </p>
+          <p>
+            <strong>Acceptable use:</strong> You will not misuse the service, attempt unauthorized
+            access, distribute malware, or violate applicable laws.
+          </p>
+          <p>
+            <strong>Content &amp; IP:</strong> All content remains the intellectual property of the
+            respective creators. You may not copy, redistribute, or resell protected materials.
+          </p>
+          <p>
+            <strong>Age requirement:</strong> You must be at least 18 years old to access this site.
+          </p>
+          <p>
+            <strong>Not legal advice:</strong> These terms are provided for informational purposes
+            only and do not constitute legal advice. Consult a lawyer for legal guidance.
+          </p>
+          <p>
+            Additional clauses: By continuing, you confirm you understand the risks of online
+            transactions, acknowledge that content availability may change without notice, and
+            agree that disputes will be handled according to applicable local laws.
+          </p>
+        </div>
+        <div class="terms-actions hidden">
+          <button class="agree">Agree</button>
+          <button class="age">I Am Over 18 Years Of Age</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
